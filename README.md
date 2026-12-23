@@ -13,7 +13,7 @@ USDC on Base. Everything below is first-hand from runs executed locally.
 ## Bots on the public ladder
 
 Both bots are active on the public ladder (rules `s3.0.1`). Record snapshot:
-**2026-12-23 02:25 UTC**.
+**2026-12-23 02:22 UTC**.
 
 | Bot | Draft | Controller | Bot page | Ranked record |
 |---|---|---|---|---|
